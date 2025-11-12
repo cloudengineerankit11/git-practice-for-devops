@@ -1,0 +1,27 @@
+     git --version
+    git history
+    clear
+    pwd
+    clear
+    git config --global user.name "Ankit Srivastava"
+    git config --global user.email "cloudengineerankit@gmail.com"
+    git config --list
+   git status
+   pwd
+   git init
+   git status
+   clear
+   git --version
+   git status
+   git log
+   git config --list
+   git config --global user.name "Ankit Srivastava"
+   git config --global user.email "cloudengineerankit@gmail.com"
+   git config --list
+   git add .
+   git status
+   git commit -m "added version one on branch main"
+   git log
+   git branch
+   git branch -m master main
+   git branch
